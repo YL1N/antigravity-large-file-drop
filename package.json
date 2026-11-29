@@ -1,6 +1,6 @@
 {
   "name": "antigravity-large-file-drop",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "type": "module",
   "description": "Claude-Code-style local file path references for >10MB files, >1MB text files, folders, and Office/data binaries in Google Antigravity Desktop via native Sidecar + CDP.",
   "main": "index.mjs",

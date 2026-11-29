@@ -7,7 +7,7 @@ import { pathToFileURL } from 'node:url';
 import { CdpInjectorController } from './lib/cdp.mjs';
 import { buildInjectedScript } from './lib/injected.mjs';
 
-const VERSION = '1.1.0';
+const VERSION = '1.1.1';
 
 export function startDaemon() {
   console.log(`[large-file-drop] Starting v${VERSION}`);
