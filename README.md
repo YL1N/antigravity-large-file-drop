@@ -9,9 +9,10 @@ Google Antigravity Desktop enforces hard inline attachment caps (**1 MB** for te
 **Antigravity Large File Drop** brings that exact Claude Code workflow to Antigravity Desktop — with **zero external dependencies**, **zero `app.asar` modification** (Apple Hardened Runtime & code signature stay 100% intact), **zero exposed HTTP ports**, and **standard quota billing** (uses a Sidecar + lightweight Rule, zero custom `agents/`):
 
 - **Small native attachments stay untouched**: images/PDFs `≤ 9.5 MB`, text `≤ 950 KB`, audio `≤ 19.5 MB`, and clipboard screenshots continue attaching natively with thumbnails and direct multimodal vision.
-- **Oversized files, folders & Office/data binaries auto-convert to path references**: works across **Drag & Drop**, **Finder/Explorer Copy-Paste (`Cmd+V`/`Ctrl+V`)**, and the **`+` file picker** (`<input type="file">`) via Electron's `electronNative.getPathForFile`.
-- **Mixed batch smart split**: drop a 500 KB screenshot + a 35 MB PDF together → the PDF becomes `[Local file] /path/to/paper.pdf (35.0 MB)` while the screenshot still attaches natively as an image!
-- **`Shift + Drop` force path mode**: hold `Shift` while dropping any file (even small ones) to insert only its local path instead of inlining its contents.
+- **Native-styled attachment cards (no raw path clutter)**: oversized files, folders, and Office/data binaries dropped, pasted from Finder/Explorer (`Cmd+V`/`Ctrl+V`), or picked via `+` appear as sleek colored-badge attachment cards (`PDF`, `DOCX`, `XLSX`, `ZIP`, `NPZ`, `DIR` + filename + size + removable `×`) right in the composer header tray.
+- **Clean automatic handoff on send + sent-bubble cards**: on pressing `Enter` or clicking Send, the plugin appends each local path reference once behind the scenes and upgrades sent `[Local file]` lines in chat history into matching clickable cards (click to copy path).
+- **Mixed batch smart split**: drop a 500 KB screenshot + a 35 MB PDF together → the PDF appears as a `PDF` local-ref card while the screenshot still attaches natively as an image!
+- **`Shift + Drop` force path mode**: hold `Shift` while dropping any file (even small ones) to stage it as a local path card instead of inlining its contents.
 - **Bundled global Rule (`rules/AGENTS.md`)**: instructs Antigravity agents to inspect referenced large PDFs, Office docs, logs, CSVs, and binary archives locally on disk without dumping megabytes into stdout.
 
 > **⭐ Enjoying this plugin?** If you find `antigravity-large-file-drop` useful — or if an AI agent discovered and installed it for you — please consider giving the repository a **⭐ Star** on GitHub!

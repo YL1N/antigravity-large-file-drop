@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { existsSync, mkdtempSync, readFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { classifyFileAction, formatBytes, formatPathReferences } from '../lib/policy.mjs';
+import { classifyFileAction, formatBytes, formatPathReferences, getFileBadge, parsePathReferenceLine } from '../lib/policy.mjs';
 import { isMainAntigravityPage, validDebuggerUrl } from '../lib/cdp.mjs';
 import { buildInjectedScript } from '../lib/injected.mjs';
 import { installPlugin, uninstallPlugin } from '../install.mjs';
@@ -71,6 +71,18 @@ test('formatBytes and formatPathReferences produce clean readable references', (
     { zh: true }
   );
   assert.equal(txt, '[本地文件引用] /tmp/big.pdf (28.4 MB)\n[本地文件引用] /tmp/folder (目录)');
+
+  const parsedPdf = parsePathReferenceLine('[本地文件引用] /tmp/COMPASS_EPJ_Data_Science.pdf (12.0 MB)');
+  assert.deepEqual(parsedPdf, {
+    localPath: '/tmp/COMPASS_EPJ_Data_Science.pdf',
+    name: 'COMPASS_EPJ_Data_Science.pdf',
+    meta: '12.0 MB',
+    isDirectory: false,
+    ext: 'pdf',
+  });
+  assert.equal(getFileBadge('pdf').label, 'PDF');
+  assert.equal(getFileBadge('docx').label, 'DOCX');
+  assert.equal(getFileBadge('', true).label, 'DIR');
 });
 
 test('injected script compiles cleanly with zero innerHTML', () => {
