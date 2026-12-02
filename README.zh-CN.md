@@ -85,6 +85,7 @@ node --test tests/*.test.mjs
 
 - [`antigravity-session-bus`](https://github.com/YL1N/antigravity-session-bus) — 跨项目会话通信总线（MCP + Sidecar）
 - [`antigravity-inline-fork`](https://github.com/YL1N/antigravity-inline-fork) — 类 Claude Desktop 左侧菜单与每条消息下方内联 Fork 插件
+- [`antigravity-effort-pill`](https://github.com/YL1N/antigravity-effort-pill) — 模型选择按钮旁独立 Thinking Effort 快捷切换胶囊
 
 ## 开源协议
 

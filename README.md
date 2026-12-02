@@ -85,6 +85,7 @@ node --test tests/*.test.mjs
 
 - [`antigravity-session-bus`](https://github.com/YL1N/antigravity-session-bus) — Cross-project conversation messaging bus (MCP + Sidecar)
 - [`antigravity-inline-fork`](https://github.com/YL1N/antigravity-inline-fork) — Claude-Desktop-style inline Fork buttons in sidebar menu and every message bar
+- [`antigravity-effort-pill`](https://github.com/YL1N/antigravity-effort-pill) — Standalone native-styled Thinking Effort quick-switcher pill beside the Model Selector
 
 ## License
 
