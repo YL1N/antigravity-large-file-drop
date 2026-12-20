@@ -89,4 +89,6 @@ node --test tests/*.test.mjs
 
 ## 开源协议
 
-[MIT](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
+[MIT + NO CLAUDE (MITNC-1.0)](LICENSE)

@@ -4,7 +4,7 @@
   "type": "module",
   "description": "Claude-Code-style local file path references for >10MB files, >1MB text files, folders, and Office/data binaries in Google Antigravity Desktop via native Sidecar + CDP.",
   "main": "index.mjs",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "author": "YL1N",
   "repository": {
     "type": "git",
